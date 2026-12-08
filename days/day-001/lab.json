@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "project": "100 Days of Cloud",
+  "day": 1,
+  "total_days": 100,
+  "provider": "AWS",
+  "platform": "KodeKloud",
+  "title": "Create an EC2 Key Pair",
+  "service": "Amazon EC2",
+  "category": "Compute",
+  "region": "us-east-1",
+  "difficulty": "Foundational",
+  "method": "AWS CLI",
+  "status": "completed",
+  "completed_at": "2026-12-08",
+  "objective": "Criar um par de chaves RSA utilizando o AWS CLI.",
+  "resources": [
+    {
+      "type": "EC2 Key Pair",
+      "name": "nautilus-kp",
+      "key_type": "RSA"
+    }
+  ],
+  "skills": [
+    "AWS CLI",
+    "Amazon EC2",
+    "Asymmetric Cryptography",
+    "Access Management"
+  ],
+  "learning": "Reforçar a familiaridade com a criação de pares de chaves e os conceitos de autenticação em instâncias EC2.",
+  "publication": {
+    "platform": "LinkedIn",
+    "status": "pending",
+    "approved": false,
+    "scheduled_at": null,
+    "buffer_post_id": null
+  },
+  "hashtags": [
+    "100DaysOfCloud",
+    "AWS",
+    "AmazonEC2",
+    "AWSCLI",
+    "CloudComputing",
+    "DevOps"
+  ]
+}

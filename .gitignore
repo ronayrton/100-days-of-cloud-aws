@@ -1,0 +1,29 @@
+# AWS credentials
+.aws/
+credentials
+credentials.json
+
+# Private keys
+*.pem
+*.key
+*.ppk
+*.pfx
+
+# Secrets
+.env
+.env.*
+!.env.example
+secrets.json
+
+# Logs and temporary files
+*.log
+*.tmp
+temp/
+
+# IDE
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini
